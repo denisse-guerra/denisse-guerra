@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/denisse-guerra"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Denisse%20Guerra&fontSize=76&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Cybersecurity%20%C2%B7%20Network%20Architecture%20%C2%B7%20XR%20Development&descSize=22&descAlignY=64" width="100%" alt="Denisse Guerra — Agentic Solutions, Cloud Security and XR Development" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=32&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+zero-trust+infrastructure+%26+local-first+systems.;%3E+3D+digital+twins+%26+point-cloud+workflows.;%3E+cryptographic+privacy+%26+security+auditing." width="100%" alt="Focus areas" />
+  <a href="https://github.com/denisse-guerra"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Denisse%20Guerra&fontSize=76&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Reinventing%20Healthtech%20%C2%B7%20AI%20Safety%20Compliance%20%C2%B7%20XR%20Development&descSize=22&descAlignY=64" width="100%" alt="Denisse Guerra — Agentic Solutions, Cloud Security and XR Development" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=32&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+zero-trust+infrastructure+%26+sovereign+and+provided+systems.;%3E+3D+digital+twins+%26+point-cloud+workflows.;%3E+cryptographic+privacy+%26+security+reviews." width="100%" alt="Focus areas" />
 </p>
 
 <p align="center">
@@ -19,9 +19,9 @@
 
 ```python
 me = {
-    "does":     ", Network Architecture & XR Development",
+    "does":     "AI and Cloud-powered solutions, Cyber Defense & XR Development",
     "based":    "San Francisco, CA",
-    "focus":    ["Zero-Trust SaaS", "On-Premises Sovereignty", "3D LiDAR-based Twins"],
-    "speaks":   ["Spanish", "English"],
+    "focus":    ["Renovating Healthtech systems", "Zero-Trust Architectures", "3D LiDAR-based Twins"],
+    "speaks":   ["Español", "English"],
     "pronouns": "she/her",
 }
